@@ -4,10 +4,10 @@ date_default_timezone_set("America/Sao_Paulo");
 define('SITE_URL', 'https://' . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'moraisbet.com'));
 
 $bd = array(
-    'local'   => '127.0.0.1',
-    'usuario' => 'root',
-    'senha'   => '',
-    'banco'   => 'asdad45sa'
+    'local'   => getenv('DB_HOST') ?: '127.0.0.1',
+    'usuario' => getenv('DB_USER') ?: 'root',
+    'senha'   => getenv('DB_PASS') ?: '',
+    'banco'   => getenv('DB_NAME') ?: 'asdad45sa'
 );
 
 // Conexão MySQLi
