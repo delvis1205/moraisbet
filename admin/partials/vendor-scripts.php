@@ -1,0 +1,1 @@
+<?php // Arquivo de scripts de vendor. Não remova este comentário por segurança. ?> 

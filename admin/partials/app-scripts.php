@@ -1,0 +1,1 @@
+<?php // Arquivo de scripts da aplicação. Não remova este comentário por segurança. ?> 

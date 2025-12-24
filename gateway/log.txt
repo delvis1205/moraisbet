@@ -1,0 +1,40 @@
+[2025-09-29 23:51:13] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"testegate","amount":5}
+[2025-09-29 23:51:13] Erro cURL: URL using bad/illegal format or missing URL
+[2025-09-29 23:51:13] Resposta da API: 
+[2025-09-29 23:51:13] Erro ao decodificar JSON: Syntax error
+[2025-09-29 23:51:46] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"testegate","amount":5}
+[2025-09-29 23:51:46] Erro cURL: URL using bad/illegal format or missing URL
+[2025-09-29 23:51:46] Resposta da API: 
+[2025-09-29 23:51:46] Erro ao decodificar JSON: Syntax error
+[2025-09-29 23:51:55] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"testegate","amount":5}
+[2025-09-29 23:51:55] Erro cURL: URL using bad/illegal format or missing URL
+[2025-09-29 23:51:55] Resposta da API: 
+[2025-09-29 23:51:55] Erro ao decodificar JSON: Syntax error
+[2025-09-29 23:52:19] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"johnteste1","amount":5}
+[2025-09-29 23:52:19] Erro cURL: URL using bad/illegal format or missing URL
+[2025-09-29 23:52:19] Resposta da API: 
+[2025-09-29 23:52:19] Erro ao decodificar JSON: Syntax error
+[2025-09-29 23:57:58] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"lkasdmaskml","amount":5}
+[2025-09-29 23:57:58] Erro cURL: URL using bad/illegal format or missing URL
+[2025-09-29 23:57:58] Resposta da API: 
+[2025-09-29 23:57:58] Erro ao decodificar JSON: Syntax error
+[2025-09-30 00:00:06] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"lkasdmaskml","amount":5}
+[2025-09-30 00:00:06] Erro cURL: URL using bad/illegal format or missing URL
+[2025-09-30 00:00:06] Resposta da API: 
+[2025-09-30 00:00:06] Erro ao decodificar JSON: Syntax error
+[2025-09-30 00:03:25] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"ksjsjs","amount":5}
+[2025-09-30 00:03:25] Erro cURL: URL using bad/illegal format or missing URL
+[2025-09-30 00:03:25] Resposta da API: 
+[2025-09-30 00:03:25] Erro ao decodificar JSON: Syntax error
+[2025-10-23 22:52:55] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"kaioox3324","amount":5}
+[2025-10-23 22:52:55] Erro cURL: URL using bad/illegal format or missing URL
+[2025-10-23 22:52:55] Resposta da API: 
+[2025-10-23 22:52:55] Erro ao decodificar JSON: Syntax error
+[2025-10-23 22:53:24] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"kaioox3324","amount":5}
+[2025-10-23 22:53:24] Erro cURL: URL using bad/illegal format or missing URL
+[2025-10-23 22:53:24] Resposta da API: 
+[2025-10-23 22:53:24] Erro ao decodificar JSON: Syntax error
+[2025-10-25 02:58:55] Dados JSON enviados: {"method":"user_deposit","agent_code":"28fd0b9c-7004-46fd-8922-cebc96827215","agent_token":"efd02bfb-c25f-4631-a9aa-193d7daa342e","user_code":"kaio","amount":6}
+[2025-10-25 02:58:55] Erro cURL: URL using bad/illegal format or missing URL
+[2025-10-25 02:58:55] Resposta da API: 
+[2025-10-25 02:58:55] Erro ao decodificar JSON: Syntax error
